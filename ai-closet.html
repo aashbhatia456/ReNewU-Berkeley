@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Closet Assistant — ReNewU</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html">ReNewU</a>
+    <nav class="nav-links nav-dropdowns">
+      <div class="nav-item"><button class="nav-trigger">Marketplace ⌄</button><div class="dropdown">
+        <a href="marketplace.html">Buy</a><a href="trade.html">Trade</a><a href="collections.html">Campus Collections</a>
+        <a href="closets.html">Featured Closets</a><a href="trending.html">Trending on Campus</a><a href="drops.html">Mystery Drops</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Community ⌄</button><div class="dropdown">
+        <a href="boards.html">Outfit Boards</a><a href="lookbook.html">Campus Lookbook</a><a href="activity.html">Friend Activity</a><a href="closets.html">Campus Closets</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Swap Meets ⌄</button><div class="dropdown">
+        <a href="events.html">Upcoming Events</a><a href="events.html#preview">Digital Swap Preview</a><a href="events.html#booths">Reserve a Booth</a><a href="donate.html">Donate Leftovers</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Impact ⌄</button><div class="dropdown">
+        <a href="impact.html">My Impact</a><a href="donate.html">Donation Closet</a><a href="impact.html#leaderboard">Campus Leaderboard</a>
+      </div></div>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn">⌕</button><button class="add-btn" id="globalAddBtn">＋</button><a class="profile-dot" href="closets.html">AB</a>
+    </div>
+  </div>
+</header>
+<main><section class="page-hero impact-hero"><div class="container"><div class="sticker sticker-yellow">YOUR DIGITAL CLOSET</div><h1>A smarter way to <span>edit your wardrobe.</span></h1><p>Turn your closet into useful recommendations instead of a pile of forgotten clothes.</p></div></section><section class="content-section"><div class="container ai-layout"><div class="ai-dashboard"><div class="ai-stat"><span>ITEMS</span><strong>42</strong></div><div class="ai-stat"><span>EST. CLOSET VALUE</span><strong>$1,870</strong></div><div class="ai-stat"><span>OUTFITS FOUND</span><strong>18</strong></div><div class="ai-recs"><div><span>SELL</span><b>Blue hoodie</b><small>Low wear frequency · est. $34</small></div><div><span>KEEP</span><b>Denim jacket</b><small>High outfit versatility</small></div><div><span>STYLE</span><b>White jeans</b><small>Works with 7 items already in your closet</small></div></div></div><div class="ai-copy"><div class="section-kicker">AI CLOSET ASSISTANT</div><h2>Use what you already own, better.</h2><p>The assistant can identify underused items, suggest outfits, and flag pieces that may be better to sell or trade.</p><button class="pill-btn">Scan my closet</button></div></div></section></main>
+<div class="modal" id="globalAddModal"><div class="modal-card add-flow-card"><button class="modal-close" id="globalAddClose">×</button><div class="sticker sticker-blue">ADD TO YOUR CLOSET</div><h2>List something new.</h2><div class="upload-box">＋<span>Add photos</span><small>AI can help identify category, color, and price.</small></div><div class="sell-form"><label>Item name<input placeholder="e.g. Vintage denim jacket"></label><div class="two-col"><label>Brand<input placeholder="Brand"></label><label>Size<select><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option></select></label></div><div class="two-col"><label>Condition<select><option>Like new</option><option>Excellent</option><option>Good</option><option>Vintage</option></select></label><label>Price<input placeholder="$"></label></div><label class="check-row"><input type="checkbox"> Open to trade</label><button class="pill-btn" id="globalPublish">Publish listing</button></div></div></div><footer class="footer"><div class="container footer-grid"><div><a class="logo" href="index.html">ReNewU</a><p>Campus fashion, recirculated.</p></div><div class="footer-links"><a href="marketplace.html">Marketplace</a><a href="events.html">Swap Meets</a><a href="impact.html">Impact</a><a href="about.html">About</a></div><div class="footer-note">Product concept · 2026</div></div></footer>
+<script src="script.js"></script></body></html>

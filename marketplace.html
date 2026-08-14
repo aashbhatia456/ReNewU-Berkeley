@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Marketplace — ReNewU</title>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html">ReNewU</a>
+    <nav class="nav-links nav-dropdowns">
+      <div class="nav-item"><button class="nav-trigger">Marketplace ⌄</button><div class="dropdown">
+        <a href="marketplace.html">Buy</a><a href="trade.html">Trade</a><a href="collections.html">Campus Collections</a>
+        <a href="closets.html">Featured Closets</a><a href="trending.html">Trending on Campus</a><a href="drops.html">Mystery Drops</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Community ⌄</button><div class="dropdown">
+        <a href="boards.html">Outfit Boards</a><a href="lookbook.html">Campus Lookbook</a><a href="activity.html">Friend Activity</a><a href="closets.html">Campus Closets</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Swap Meets ⌄</button><div class="dropdown">
+        <a href="events.html">Upcoming Events</a><a href="events.html#preview">Digital Swap Preview</a><a href="events.html#booths">Reserve a Booth</a><a href="donate.html">Donate Leftovers</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Impact ⌄</button><div class="dropdown">
+        <a href="impact.html">My Impact</a><a href="donate.html">Donation Closet</a><a href="impact.html#leaderboard">Campus Leaderboard</a>
+      </div></div>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn">⌕</button><button class="add-btn" id="globalAddBtn">＋</button><a class="profile-dot" href="closets.html">AB</a>
+    </div>
+  </div>
+</header>
+
+
+<main>
+  <section class="page-hero marketplace-hero">
+    <div class="container">
+      <div class="sticker sticker-yellow">UC BERKELEY MARKETPLACE</div>
+      <h1>Shop what's already <span>on campus.</span></h1>
+      <p>Browse closets from verified students near you. Save favorites, filter by category, and arrange local pickup.</p>
+    </div>
+  </section>
+
+  <section class="market-controls">
+    <div class="container">
+      <div class="search-wrap">
+        <input id="marketSearch" type="search" placeholder="Search tops, denim, bags, brands...">
+        <select id="sizeFilter">
+          <option value="all">All sizes</option>
+          <option value="XS">XS</option><option value="S">S</option><option value="M">M</option>
+          <option value="L">L</option><option value="XL">XL</option>
+        </select>
+      </div>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="tops">Tops</button>
+        <button class="filter" data-filter="outerwear">Outerwear</button>
+        <button class="filter" data-filter="bottoms">Bottoms</button>
+        <button class="filter" data-filter="dresses">Dresses</button>
+        <button class="filter" data-filter="accessories">Accessories</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="market-grid-section">
+    <div class="container">
+      <div class="market-head">
+        <div><h2>Fresh on campus</h2><p id="resultCount">12 listings</p></div>
+        <button class="outline-btn" id="sellOpen">＋ Sell an item</button>
+      </div>
+      <div class="listing-grid" id="listingGrid">
+
+        <a class="listing-card" href="product.html" data-category="tops" data-size="S" data-name="baby tee cream">
+          <div class="listing-img li1"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Cream Baby Tee</h3><p>Size S · Like new</p></div><strong>$18</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="outerwear" data-size="M" data-name="blue denim jacket">
+          <div class="listing-img li2"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Oversized Denim Jacket</h3><p>Size M · Excellent</p></div><strong>$42</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="bottoms" data-size="S" data-name="cargo pants">
+          <div class="listing-img li3"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Relaxed Cargo Pants</h3><p>Size S · Good</p></div><strong>$30</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="accessories" data-size="all" data-name="brown shoulder bag">
+          <div class="listing-img li4"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Mini Shoulder Bag</h3><p>One size · Like new</p></div><strong>$26</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="dresses" data-size="XS" data-name="yellow mini dress">
+          <div class="listing-img li5"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Butter Yellow Mini</h3><p>Size XS · Excellent</p></div><strong>$22</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="tops" data-size="M" data-name="blue cardigan knit">
+          <div class="listing-img li6"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Cloud Blue Cardigan</h3><p>Size M · Like new</p></div><strong>$28</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="bottoms" data-size="M" data-name="denim mini skirt">
+          <div class="listing-img li7"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Denim Mini Skirt</h3><p>Size M · Good</p></div><strong>$24</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="outerwear" data-size="L" data-name="brown leather jacket">
+          <div class="listing-img li8"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Vintage Moto Jacket</h3><p>Size L · Vintage</p></div><strong>$58</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="tops" data-size="XS" data-name="striped knit top">
+          <div class="listing-img li9"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Striped Knit Top</h3><p>Size XS · Like new</p></div><strong>$20</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="dresses" data-size="S" data-name="blue slip dress">
+          <div class="listing-img li10"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Blue Slip Dress</h3><p>Size S · Excellent</p></div><strong>$32</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="accessories" data-size="all" data-name="yellow sunglasses">
+          <div class="listing-img li11"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Retro Sunglasses</h3><p>One size · Good</p></div><strong>$14</strong></div>
+        </a>
+
+        <a class="listing-card" href="product.html" data-category="bottoms" data-size="L" data-name="linen pants cream">
+          <div class="listing-img li12"><button class="heart" type="button">♡</button><span class="tag">Berkeley</span></div>
+          <div class="listing-info"><div><h3>Wide-Leg Linen Pants</h3><p>Size L · Like new</p></div><strong>$34</strong></div>
+        </a>
+
+      </div>
+      <div id="emptyState" class="empty-state">No listings match those filters yet.</div>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="sellModal">
+  <div class="modal-card">
+    <button class="modal-close" id="sellClose">×</button>
+    <div class="sticker sticker-blue">SELL ON RENEWU</div>
+    <h2>List something from your closet.</h2>
+    <div class="sell-form">
+      <label>Item name<input placeholder="e.g. Vintage cardigan"></label>
+      <div class="two-col">
+        <label>Price<input placeholder="$"></label>
+        <label>Size<select><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option></select></label>
+      </div>
+      <label>Category<select><option>Tops</option><option>Outerwear</option><option>Bottoms</option><option>Dresses</option><option>Accessories</option></select></label>
+      <label>Condition<select><option>Like new</option><option>Excellent</option><option>Good</option><option>Vintage</option></select></label>
+      <button class="pill-btn" id="publishDemo">Publish demo listing</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="globalAddModal"><div class="modal-card add-flow-card"><button class="modal-close" id="globalAddClose">×</button><div class="sticker sticker-blue">ADD TO YOUR CLOSET</div><h2>List something new.</h2><div class="upload-box">＋<span>Add photos</span><small>AI can help identify category, color, and price.</small></div><div class="sell-form"><label>Item name<input placeholder="e.g. Vintage denim jacket"></label><div class="two-col"><label>Brand<input placeholder="Brand"></label><label>Size<select><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option></select></label></div><div class="two-col"><label>Condition<select><option>Like new</option><option>Excellent</option><option>Good</option><option>Vintage</option></select></label><label>Price<input placeholder="$"></label></div><label class="check-row"><input type="checkbox"> Open to trade</label><button class="pill-btn" id="globalPublish">Publish listing</button></div></div></div><footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html">ReNewU</a>
+      <p>Campus fashion, recirculated.</p>
+    </div>
+    <div class="footer-links">
+      <a href="marketplace.html">Marketplace</a>
+      <a href="events.html">Swap Meets</a>
+      <a href="impact.html">Impact</a>
+      <a href="about.html">About</a>
+    </div>
+    <div class="footer-note">Product concept · 2026</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>

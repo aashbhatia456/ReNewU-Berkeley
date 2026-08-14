@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Impact — ReNewU</title>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html">ReNewU</a>
+    <nav class="nav-links nav-dropdowns">
+      <div class="nav-item"><button class="nav-trigger">Marketplace ⌄</button><div class="dropdown">
+        <a href="marketplace.html">Buy</a><a href="trade.html">Trade</a><a href="collections.html">Campus Collections</a>
+        <a href="closets.html">Featured Closets</a><a href="trending.html">Trending on Campus</a><a href="drops.html">Mystery Drops</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Community ⌄</button><div class="dropdown">
+        <a href="boards.html">Outfit Boards</a><a href="lookbook.html">Campus Lookbook</a><a href="activity.html">Friend Activity</a><a href="closets.html">Campus Closets</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Swap Meets ⌄</button><div class="dropdown">
+        <a href="events.html">Upcoming Events</a><a href="events.html#preview">Digital Swap Preview</a><a href="events.html#booths">Reserve a Booth</a><a href="donate.html">Donate Leftovers</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Impact ⌄</button><div class="dropdown">
+        <a href="impact.html">My Impact</a><a href="donate.html">Donation Closet</a><a href="impact.html#leaderboard">Campus Leaderboard</a>
+      </div></div>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn">⌕</button><button class="add-btn" id="globalAddBtn">＋</button><a class="profile-dot" href="closets.html">AB</a>
+    </div>
+  </div>
+</header>
+
+
+<main>
+  <section class="page-hero impact-hero">
+    <div class="container">
+      <div class="sticker sticker-yellow">REWEAR > REBUY</div>
+      <h1>Your closet can <span>do more.</span></h1>
+      <p>ReNewU makes reuse visible by turning every sale, swap, and donation into a personal impact story.</p>
+    </div>
+  </section>
+
+  <section class="impact-dashboard-section">
+    <div class="container dashboard">
+      <div class="profile-head">
+        <div class="avatar big">AB</div>
+        <div><small>YOUR RENEWU IMPACT</small><h2>Aashna's closet loop</h2></div>
+      </div>
+      <div class="impact-stats">
+        <div class="stat s1"><strong>12</strong><span>items recirculated</span></div>
+        <div class="stat s2"><strong>8</strong><span>campus pickups</span></div>
+        <div class="stat s3"><strong>4</strong><span>swap events joined</span></div>
+        <div class="stat s4"><strong>3</strong><span>items donated</span></div>
+      </div>
+      <div class="impact-note">
+        <h3>What ReNewU measures</h3>
+        <p>The prototype focuses on simple, understandable indicators: items kept in circulation, local transactions, swap participation, and donations. More advanced environmental estimates could be added later with transparent methodology.</p>
+      </div>
+    </div>
+  </section>
+<section class="content-section" id="leaderboard"><div class="container leaderboard"><div><div class="section-kicker">CAMPUS LEADERBOARD</div><h2>Which campus recirculates the most?</h2></div><div class="leader-list"><div><span>1</span><b>UC Berkeley</b><strong>18,420 items</strong></div><div><span>2</span><b>UCLA</b><strong>17,960 items</strong></div><div><span>3</span><b>USC</b><strong>15,310 items</strong></div></div></div></section></main>
+
+<div class="modal" id="globalAddModal"><div class="modal-card add-flow-card"><button class="modal-close" id="globalAddClose">×</button><div class="sticker sticker-blue">ADD TO YOUR CLOSET</div><h2>List something new.</h2><div class="upload-box">＋<span>Add photos</span><small>AI can help identify category, color, and price.</small></div><div class="sell-form"><label>Item name<input placeholder="e.g. Vintage denim jacket"></label><div class="two-col"><label>Brand<input placeholder="Brand"></label><label>Size<select><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option></select></label></div><div class="two-col"><label>Condition<select><option>Like new</option><option>Excellent</option><option>Good</option><option>Vintage</option></select></label><label>Price<input placeholder="$"></label></div><label class="check-row"><input type="checkbox"> Open to trade</label><button class="pill-btn" id="globalPublish">Publish listing</button></div></div></div><footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html">ReNewU</a>
+      <p>Campus fashion, recirculated.</p>
+    </div>
+    <div class="footer-links">
+      <a href="marketplace.html">Marketplace</a>
+      <a href="events.html">Swap Meets</a>
+      <a href="impact.html">Impact</a>
+      <a href="about.html">About</a>
+    </div>
+    <div class="footer-note">Product concept · 2026</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>

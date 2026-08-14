@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Swap Meets — ReNewU</title>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html">ReNewU</a>
+    <nav class="nav-links nav-dropdowns">
+      <div class="nav-item"><button class="nav-trigger">Marketplace ⌄</button><div class="dropdown">
+        <a href="marketplace.html">Buy</a><a href="trade.html">Trade</a><a href="collections.html">Campus Collections</a>
+        <a href="closets.html">Featured Closets</a><a href="trending.html">Trending on Campus</a><a href="drops.html">Mystery Drops</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Community ⌄</button><div class="dropdown">
+        <a href="boards.html">Outfit Boards</a><a href="lookbook.html">Campus Lookbook</a><a href="activity.html">Friend Activity</a><a href="closets.html">Campus Closets</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Swap Meets ⌄</button><div class="dropdown">
+        <a href="events.html">Upcoming Events</a><a href="events.html#preview">Digital Swap Preview</a><a href="events.html#booths">Reserve a Booth</a><a href="donate.html">Donate Leftovers</a>
+      </div></div>
+      <div class="nav-item"><button class="nav-trigger">Impact ⌄</button><div class="dropdown">
+        <a href="impact.html">My Impact</a><a href="donate.html">Donation Closet</a><a href="impact.html#leaderboard">Campus Leaderboard</a>
+      </div></div>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn">⌕</button><button class="add-btn" id="globalAddBtn">＋</button><a class="profile-dot" href="closets.html">AB</a>
+    </div>
+  </div>
+</header>
+
+
+<main>
+  <section class="page-hero events-hero">
+    <div class="container">
+      <div class="sticker sticker-blue">IRL, ON PURPOSE</div>
+      <h1>Swap meets that feel more like <span>a campus social.</span></h1>
+      <p>Bring what you don't wear, leave with something new, and meet the people behind the closets.</p>
+    </div>
+  </section>
+
+  <section class="events-list-section">
+    <div class="container">
+      <div class="events-grid">
+        <article class="big-event">
+          <div class="event-art yellow-art"><span>ReNewU presents</span><h2>Fall Closet Swap</h2><b>UC BERKELEY</b></div>
+          <div class="event-details">
+            <div><small>DATE</small><strong>September 19</strong></div>
+            <div><small>TIME</small><strong>12–4 PM</strong></div>
+            <div><small>PLACE</small><strong>Memorial Glade</strong></div>
+            <p>Shop student racks, trade pieces with friends, and donate anything you don't want to take home.</p>
+            <button class="pill-btn rsvp-demo">Reserve my spot</button>
+          </div>
+        </article>
+
+        <article class="small-event blue-event">
+          <span class="event-badge">COMING SOON</span><h3>Sorority Row Closet Crawl</h3><p>Multi-house resale pop-up with curated student racks.</p><div>Berkeley · October</div>
+        </article>
+        <article class="small-event brown-event">
+          <span class="event-badge">COMING SOON</span><h3>Finals Week Closet Cleanout</h3><p>Sell, donate, and clear your closet before winter break.</p><div>Berkeley · December</div>
+        </article>
+      </div>
+    </div>
+  </section>
+<section class="content-section" id="preview"><div class="container preview-grid"><div class="preview-copy"><div class="section-kicker">DIGITAL SWAP PREVIEW</div><h2>See what's coming before you arrive.</h2><p>Attendees can upload items they plan to bring, save favorites, and plan which booths to visit.</p></div><div class="preview-phone"><div class="preview-item pi1"></div><div class="preview-item pi2"></div><div class="preview-item pi3"></div><div class="preview-item pi4"></div></div></div></section><section class="content-section booth-section" id="booths"><div class="container split-grid"><div><div class="section-kicker">RESERVE A BOOTH</div><h2>Make your rack part of the event.</h2><p>Students and campus organizations can reserve selling space in advance.</p></div><div class="booth-card"><span>SELLER SPOT</span><strong>$8</strong><p>Includes one rack space + digital event listing.</p><button class="pill-btn">Reserve booth</button></div></div></section></main>
+
+<div class="modal" id="globalAddModal"><div class="modal-card add-flow-card"><button class="modal-close" id="globalAddClose">×</button><div class="sticker sticker-blue">ADD TO YOUR CLOSET</div><h2>List something new.</h2><div class="upload-box">＋<span>Add photos</span><small>AI can help identify category, color, and price.</small></div><div class="sell-form"><label>Item name<input placeholder="e.g. Vintage denim jacket"></label><div class="two-col"><label>Brand<input placeholder="Brand"></label><label>Size<select><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option></select></label></div><div class="two-col"><label>Condition<select><option>Like new</option><option>Excellent</option><option>Good</option><option>Vintage</option></select></label><label>Price<input placeholder="$"></label></div><label class="check-row"><input type="checkbox"> Open to trade</label><button class="pill-btn" id="globalPublish">Publish listing</button></div></div></div><footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html">ReNewU</a>
+      <p>Campus fashion, recirculated.</p>
+    </div>
+    <div class="footer-links">
+      <a href="marketplace.html">Marketplace</a>
+      <a href="events.html">Swap Meets</a>
+      <a href="impact.html">Impact</a>
+      <a href="about.html">About</a>
+    </div>
+    <div class="footer-note">Product concept · 2026</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
